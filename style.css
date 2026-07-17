@@ -1,0 +1,61 @@
+body{
+    background: #c1faca;
+}
+
+.SubHead {
+    color: rgb(4, 0, 12);
+    transition: .3s;
+    text-align: center;
+}
+
+.SubHead:hover {
+    color: #0400ff;
+    text-shadow: 0 0 12px #0c1fef;
+}
+
+.text {
+    color: rgb(0, 0, 0);
+    transition: .3s;
+    text-align: center;
+}
+
+.text:hover {
+    color: #0101f8;
+    text-shadow: 0 0 12px #0b27f6;
+}
+
+.choices{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.choices button{
+    padding:20px 20px;
+    font-size:20px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+    background:#026271;
+    color:rgb(240, 240, 240);
+}
+
+.choices button:hover{
+    transform:scale(1.1);
+    background:#9b0bf5;
+}
+
+#grid {
+    width: 550px;
+    height: 550px;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    grid-template-rows: repeat(16, 1fr);
+    margin: 20px auto;
+    background-color: white;
+}
+
+.square {
+    border: 1px solid #141313;
+}
